@@ -4,6 +4,8 @@ Un planeta chiquito para ti solo. Gíralo, **llénalo de casas, árboles, faros 
 
 Juguete 3D para el navegador, hecho con [Three.js](https://threejs.org). No se gana ni se pierde.
 
+**[▶ Abrirlo ahora](https://iptonx.github.io/mini-planeta/)** (en computadora o celular, sin instalar nada)
+
 ![Un mini planeta de día, con casas, bosques y mar](docs/dia.jpg)
 
 | Atardecer | Noche |
@@ -52,4 +54,4 @@ El terreno, los modelos y los sonidos se generan con código: no hay archivos de
 
 ## Otras webs de la serie
 
-[Vuelo de papel](https://github.com/Iptonx/vuelo-de-papel) · [Sombra secreta](https://github.com/Iptonx/sombra-secreta) · [Bolaza](https://github.com/Iptonx/bolaza)
+[Vuelo de papel](https://github.com/Iptonx/vuelo-de-papel) · [Sombra secreta](https://github.com/Iptonx/sombra-secreta) · [Bolaza](https://github.com/Iptonx/bolaza) · [Tumbatodo](https://github.com/Iptonx/tumbatodo)
